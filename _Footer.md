@@ -2,6 +2,13 @@
 ### As beautiful as a shell
 
 
+- Summary:
+This project is about creating a simple shell.
+Yes, your own little bash.
+You will learn a lot about processes and file descriptors.
+- 자세한 Subject 설명 : [📚 Subject](https://github.com/mingxoxo/minishell/wiki/%F0%9F%93%9A-Subject)
+
+
 <br>
 
 >  프로젝트 기간: 2023.01.04 ~ 진행중 <br>
@@ -17,8 +24,3 @@
 
 ---------------
 
-### Summary:
-This project is about creating a simple shell.<br>
-Yes, your own little bash.<br>
-You will learn a lot about processes and file descriptors
-- 자세한 Subject 설명 : [📚 Subject](https://github.com/mingxoxo/minishell/wiki/%F0%9F%93%9A-Subject)
