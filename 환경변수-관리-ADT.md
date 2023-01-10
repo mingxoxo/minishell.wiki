@@ -24,7 +24,7 @@ typedef struct s_envp
 ## 환경변수 구조체 초기화
 
 ```c
-#include <ds_envp.h>
+#include "ds_envp.h"
 
 t_error	init_envp(t_envp *envp, char **arr);
 ```
@@ -46,7 +46,7 @@ int main(int argc, char **argv, char **envp)
 
 ### 1. key, value 형태
 ```c
-#include <ds_envp.h>
+#include "ds_envp.h"
 
 t_error	set_env(t_envp *envp, char *ori_key, char *ori_value);
 ```
@@ -66,7 +66,7 @@ t_error	set_env(t_envp *envp, char *ori_key, char *ori_value);
 
 ### 2. export 형태 ("[key]=[value]")
 ```c
-#include <ds_envp.h>
+#include "ds_envp.h"
 
 t_error	set_export(t_envp *envp, char *line);
 ```
@@ -104,7 +104,7 @@ set_env(&envp, "ABC=abc");
 ### 1. 특정 `key`에 해당하는 `enode` 검색
 
 ```c
-#include <ds_envp.h>
+#include "ds_envp.h"
 
 t_enode	*search_key_enode(t_envp *envp, char *key);
 ```
@@ -121,7 +121,7 @@ t_enode	*search_key_enode(t_envp *envp, char *key);
 ### 2. 특정 `key`에 해당하는 `value` 검색
 
 ```c
-#include <ds_envp.h>
+#include "ds_envp.h"
 
 char	*search_key_value(t_envp *envp, char *key);
 ```
@@ -140,7 +140,7 @@ char	*search_key_value(t_envp *envp, char *key);
 ## 환경변수 삭제
 
 ```c
-#include <ds_envp.h>
+#include "ds_envp.h"
 
 t_error	del_key_enode(t_envp *envp, char *key);
 ```
@@ -156,7 +156,7 @@ t_error	del_key_enode(t_envp *envp, char *key);
 ## 환경변수 구조체 해제
 
 ```c
-#include <ds_envp.h>
+#include "ds_envp.h"
 
 void	clear_envp(t_envp *envp);
 ```
