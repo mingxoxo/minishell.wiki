@@ -13,6 +13,7 @@ typedef struct s_node
 ```
 
 - 명령어를 저장하는 구문 트리 생성 시 사용
+- binary tree
 
 <br>
 
