@@ -13,7 +13,7 @@ You will learn a lot about processes and file descriptors.
 
 <br>
 
->  프로젝트 기간: 2023.01.04 ~ 진행중 <br>
+>  프로젝트 기간: 2023.01.04 ~ 01.17 <br>
 > 팀원 : wonyang, jeongmin<br>
 > 팀명 : 𝑰𝑺𝑭𝑱 특징 
 > 1. 대체로 말을 잘 듣고 조용한 편이다. 
