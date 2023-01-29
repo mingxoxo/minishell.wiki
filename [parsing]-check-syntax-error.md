@@ -1,6 +1,6 @@
 # [parsing] 1-2.check syntax error
 
-> `check_syntax.c`
+> `check_syntax.c`, `check_type.c`
 
 Assignees: [@jeongmin](https://github.com/mingxoxo) <br>
 관련 PR: [#44](https://github.com/mingxoxo/minishell/pull/44)
