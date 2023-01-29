@@ -25,6 +25,10 @@ typedef enum e_token_type
 	T_IO,       // <<, <, >>, >
 	T_PAREN,    // (, )
 	T_OPER      // &&, ||
+	T_QUOTE,    // ", '
+	T_SPACE,
+	T_DOLLER,   // $
+	T_ENVP
 }	t_ttype;
 ```
 
