@@ -1,7 +1,6 @@
-### 📄 Docs
-[📚 Subject](https://github.com/mingxoxo/minishell/wiki/%F0%9F%93%9A-Subject)
-
-🔖 Parsing
+## 📄 Docs
+### [📚 Subject](https://github.com/mingxoxo/minishell/wiki/%F0%9F%93%9A-Subject)
+### 🔖 Parsing
 1. preprocessing  <br>
   1️⃣ [tokenization](https://github.com/mingxoxo/minishell/wiki/%5Bparsing%5D-tokenization) <br>
   2️⃣ [check syntax error](https://github.com/mingxoxo/minishell/wiki/%5Bparsing%5D-check-syntax-error)
