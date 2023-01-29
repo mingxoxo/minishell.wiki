@@ -1,6 +1,8 @@
 # [parsing] 1-1.tokenization
-Assignees: [@jeongmin](https://github.com/mingxoxo) <br>
 > `token.c` `arr.c` `libft/lst*.c`
+
+Assignees: [@jeongmin](https://github.com/mingxoxo) <br>
+관련 PR : [#33](https://github.com/mingxoxo/minishell/pull/33)
  
 ---------
 
